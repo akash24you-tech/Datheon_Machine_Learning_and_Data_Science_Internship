@@ -1,0 +1,6 @@
+Model,RMSE,MAE,R2
+OLS,67278.0,48315.0,0.6546
+Ridge,67287.0,48325.0,0.6545
+Lasso,67203.0,48294.0,0.6554
+OLS with the original columns,70059.0,50670.0,0.6254
+Always guess the average,114486.0,90607.0,-0.0002
